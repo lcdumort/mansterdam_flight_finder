@@ -1,0 +1,11 @@
+[browser]
+# Don't send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[theme]
+# Accent colour used by buttons, radio buttons and charts.
+primaryColor = "#2563eb"
+
+[client]
+# Hide developer menus; keeps the page clean for everyday use.
+toolbarMode = "minimal"

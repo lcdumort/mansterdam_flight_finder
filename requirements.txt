@@ -1,0 +1,10 @@
+# Runtime dependencies
+# `flights` is the Google Flights scraper (its Python import name is `fli`).
+# It requires Python 3.10 or newer.
+flights==0.11.1
+
+# Web UI that runs in the browser. (Tested with Streamlit 1.69.)
+streamlit>=1.50,<2
+
+# Used for the comparison tables and chart in the UI.
+pandas>=2.0
